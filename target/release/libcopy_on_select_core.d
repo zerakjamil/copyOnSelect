@@ -1,0 +1,1 @@
+/Users/zerakjamil/scratch/copy-on-select/target/release/libcopy_on_select_core.rlib: /Users/zerakjamil/scratch/copy-on-select/core/src/extractor/macos.rs /Users/zerakjamil/scratch/copy-on-select/core/src/extractor.rs /Users/zerakjamil/scratch/copy-on-select/core/src/hook.rs /Users/zerakjamil/scratch/copy-on-select/core/src/lib.rs

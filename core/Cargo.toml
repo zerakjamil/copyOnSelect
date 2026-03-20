@@ -1,0 +1,13 @@
+[package]
+name = "copy-on-select-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rdev = "0.5.3"
+log = "0.4"
+arboard = "3.6.1"
+
+[dev-dependencies]
+mockall = "0.14.0"
+

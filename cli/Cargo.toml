@@ -1,0 +1,12 @@
+[package]
+name = "copy-on-select-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+copy-on-select-core = { path = "../core" }
+clap = { version = "4.4", features = ["derive"] }
+
+[target."cfg(unix)".dependencies]
+daemonize = "0.5.0"
+

@@ -1,0 +1,1 @@
+/Users/zerakjamil/scratch/copy-on-select/target/release/copy-on-select-cli: /Users/zerakjamil/scratch/copy-on-select/cli/src/main.rs /Users/zerakjamil/scratch/copy-on-select/core/src/extractor/macos.rs /Users/zerakjamil/scratch/copy-on-select/core/src/extractor.rs /Users/zerakjamil/scratch/copy-on-select/core/src/hook.rs /Users/zerakjamil/scratch/copy-on-select/core/src/lib.rs
