@@ -17,7 +17,7 @@ A blazingly fast, lightweight, cross-platform Rust daemon that automatically cop
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### macOS / Linux
 
@@ -35,7 +35,7 @@ cd copyOnSelect
 
 ---
 
-## ⚙️ Setup & Auto-Start (macOS)
+## Setup & Auto-Start (macOS)
 
 After running `./install.sh`, the binary is available at `/usr/local/bin/copy-on-select`.
 The installer will optionally set up a macOS `launchd` agent for you so the process starts automatically in the background when you log in.
@@ -47,7 +47,7 @@ The installer will optionally set up a macOS `launchd` agent for you so the proc
 
 ---
 
-## 🛠 Troubleshooting: macOS Accessibility Permissions
+## Troubleshooting: macOS Accessibility Permissions
 
 macOS aggressively protects mouse and keyboard events. **The app will fail to run if it is not granted Accessibility permissions.**
 
@@ -62,7 +62,7 @@ If you see the error: `Error starting hook: "Accessibility permissions not grant
 
 ---
 
-## 🧠 Architecture & Best Practices
+## Architecture & Best Practices
 
 To ensure `copy-on-select` never becomes computer bloatware, we strictly adhere to:
 * **Event Debouncing**: Rapid mouse drags are throttled safely so the OS event loop isn't overwhelmed.
